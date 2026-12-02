@@ -97,6 +97,7 @@ I work end to end across **React/TypeScript, Golang, Python, AWS, MongoDB and Da
 | [**MinTransfer**](https://github.com/Binwin6724/MinTransfer) | Back up, restore, recover and erase iPhone and Android phones from macOS and Windows. Local, open source, no accounts. | TypeScript |
 | [**MinSoundFX**](https://github.com/Binwin6724/MinSoundFX) | System-wide audio enhancer: EQ, headphone correction, virtual surround, dialogue and loudness, powered by a real-time native C++ engine. | TypeScript · C++ |
 | [**MinDesk**](https://github.com/Binwin6724/MinDesk) | Native macOS storage analyzer and safe cleaner. Local-only, safety-first. | Swift · SwiftUI |
+| [**MinRemote**](https://github.com/Binwin6724/MinRemote) 🆕 | Your phone is the remote for your PC: trackpad, keyboard, media, app switcher, browser and power controls over Wi-Fi. No accounts, no cloud. | TypeScript · React Native · Python |
 | [**MinLabz**](https://binwin6724.github.io/MinLabz/) | Website for the Min family of apps. | JavaScript |
 | [**Nammude Naadu**](https://binwin6724.github.io/nammude-naadu/) | A Kerala village life and mystery game, voiced in Malayalam. | JavaScript |
 
