@@ -98,7 +98,7 @@ I work end to end across **React/TypeScript, Golang, Python, AWS, MongoDB and Da
 | [**MinSoundFX**](https://github.com/Binwin6724/MinSoundFX) | System-wide audio enhancer: EQ, headphone correction, virtual surround, dialogue and loudness, powered by a real-time native C++ engine. | TypeScript · C++ |
 | [**MinDesk**](https://github.com/Binwin6724/MinDesk) | Native macOS storage analyzer and safe cleaner. Local-only, safety-first. | Swift · SwiftUI |
 | [**MinRemote**](https://github.com/Binwin6724/MinRemote) 🆕 | Your phone is the remote for your PC: trackpad, keyboard, media, app switcher, browser and power controls over Wi-Fi. No accounts, no cloud. | TypeScript · React Native · Python |
-| **MinCreator** 🆕 *(private beta)* | One place for creators and marketers to publish to 9 social platforms, schedule, track analytics and run ads — with a Claude-powered AI studio. | Next.js · TypeScript · PostgreSQL · Claude API |
+| [**MinCreator**](https://mincreator.app) 🆕 | Create once, publish everywhere: post to 9 social platforms, schedule, track analytics and run ads, with an AI coach built in. Live at [mincreator.app](https://mincreator.app). | Next.js · TypeScript · PostgreSQL · Claude API |
 | [**MinLabz**](https://binwin6724.github.io/MinLabz/) | Website for the Min family of apps. | JavaScript |
 | [**Nammude Naadu**](https://binwin6724.github.io/nammude-naadu/) | A Kerala village life and mystery game, voiced in Malayalam. | JavaScript |
 
